@@ -13,7 +13,7 @@
 <ul>
     <?php $__currentLoopData = $jobs; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $job): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
     <li>
-         <a href="<?php echo e(route('show', ['id' => $loop->index])); ?>"><h2><?php echo e($job['title']); ?></h2></a>
+         <a href="<?php echo e(route('show', ['id' => $job->id])); ?>"><h2><?php echo e($job['title']); ?></h2></a>
         <p><?php echo e($job['salary']); ?></p>
         <p><?php echo e($job['description']); ?></p>
         </li>

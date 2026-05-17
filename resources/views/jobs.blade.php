@@ -4,7 +4,7 @@
 <ul>
     @foreach ($jobs as $job)
     <li>
-         <a href="{{ route('show', ['id' => $loop->index]) }}"><h2>{{ $job['title'] }}</h2></a>
+         <a href="{{ route('show', ['id' => $job->id]) }}"><h2>{{ $job['title'] }}</h2></a>
         <p>{{ $job['salary'] }}</p>
         <p>{{ $job['description'] }}</p>
         </li>
