@@ -1,0 +1,1 @@
+<a <?php echo e($attributes); ?>> <?php echo e($slot); ?> </a><?php /**PATH C:\laravel\job_list_v2\resources\views/components/nav-link.blade.php ENDPATH**/ ?>
